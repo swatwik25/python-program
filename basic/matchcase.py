@@ -1,0 +1,16 @@
+a=int(input("Enter a number:"))
+b=int(input("Enter the second number:(a non zero integer)"))
+print("choice: ")
+print("1: addition")
+print("2: subtraction")
+print("3: multiplication")
+print("4: division")
+n=int(input("Enter your choice:"))
+match n:
+ case 1:print("add: ",a+b)
+ case 2:print("sub: ",a-b)
+ case 3:print("mult: ",a*b)
+ case 4:print("div: ",a/b)
+ case _:print("Invalid choice")
+ #case 1:print("add")
+ 
